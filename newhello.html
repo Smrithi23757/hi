@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Welcome Page</title>
+</head>
+<body>
+
+    <h1>Welcome to My Web Page!</h1>
+
+    <h2 id="date"></h2>
+    <h2 id="time"></h2>
+
+    <script>
+        function displayDateTime() {
+            var today = new Date();
+
+            document.getElementById("date").innerHTML =
+                "Date: " + today.toLocaleDateString();
+
+            document.getElementById("time").innerHTML =
+                "Time: " + today.toLocaleTimeString();
+        }
+
+        displayDateTime();
+
+        setInterval(displayDateTime, 1000);
+    </script>
+
+</body>
+</html>
